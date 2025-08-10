@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+
+  <title>Admin Dashboard</title>
+</head>
+
+<body>
+  <style>
+    
+    @media (min-width : 570px) {
+    .cs-getdiv{
+display: flex;
+justify-content: space-around;
+    }
+    }
+    img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+  </style>
+  <div class="d-flex justify-content-between m-3">
+    <h1>Admin dashboard</h1>
+    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#exampleModal"
+      data-bs-whatever="@mdo" id="modal">Add Item</button>
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">New message</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div>
+              <div class="mb-3">
+                <label for="recipient-name" class="col-form-label">Item Name :</label>
+                <input type="text" class="form-control" id="itemname">
+              </div>
+              <div class="mb-3">
+                <label for="message-text" class="col-form-label">Item description:</label>
+                <input class="form-control" id="itemdes"></input>
+              </div>
+              <div class="mb-3">
+                <label for="message-text" class="col-form-label">Item Price:</label>
+                <textarea class="form-control" id="itemprice"></textarea>
+              </div>
+              <div class="mb-3">
+                <label for="message-text" class="col-form-label">Item URL:</label>
+                <input class="form-control" id="itemurl"></input>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button id="send" type="button" class="btn btn-primary">Add item</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr>
+  <div id="items" class="cs-getdiv">
+
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+
+</html>
